@@ -114,7 +114,9 @@ class _FormularioState extends State<PageFormulario> {
 
   void send() {
     if (_formKey.currentState!.validate()) {
-      print('todo bien');
+      ScaffoldMessenger.of(context).showSnackBar(
+        SnackBar(content: const Text('datos ingresados correctamente'), duration: Duration(seconds: 2),)
+      );
       Navigator.pushNamed(
         context,
         '/resumen',

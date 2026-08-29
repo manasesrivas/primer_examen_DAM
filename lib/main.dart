@@ -39,6 +39,10 @@ class MyHomePage extends StatelessWidget {
       appBar: AppBar(title: const Text('Inicio', softWrap: true)),
       body: Column(
         children: [
+          Container(
+            margin: EdgeInsets.all(10),
+            child: Image(image: AssetImage('assets/san-fransisco-4.png')),
+          ),
           Text(
             'Registro de capaciontaciones teconologicas',
             style: TextStyle(fontWeight: FontWeight.bold, fontSize: 30),
